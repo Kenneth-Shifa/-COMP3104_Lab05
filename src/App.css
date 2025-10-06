@@ -1,0 +1,106 @@
+.App {
+  text-align: center;
+}
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+.App-header {
+  background: radial-gradient(1000px 600px at 50% -200px, rgba(97, 218, 251, 0.25), transparent),
+              radial-gradient(800px 500px at 120% 0%, rgba(97, 251, 176, 0.15), transparent),
+              #0f1220;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+  position: relative;
+  overflow: hidden;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Hero section */
+.hero {
+  position: relative;
+  padding: 3rem 2rem;
+  border-radius: 16px;
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.08), rgba(255, 255, 255, 0.02));
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.hero-glow {
+  content: '';
+  position: absolute;
+  inset: -2px;
+  background: conic-gradient(from 180deg at 50% 50%, rgba(97, 218, 251, 0.6), rgba(97, 251, 176, 0.6), rgba(180, 97, 251, 0.6), rgba(97, 218, 251, 0.6));
+  filter: blur(30px);
+  opacity: 0.25;
+  z-index: 0;
+}
+
+.hero-title {
+  margin: 0 0 0.5rem;
+  font-size: clamp(2rem, 5vw, 4rem);
+  line-height: 1.1;
+  letter-spacing: 1px;
+  text-shadow: 0 6px 24px rgba(0, 0, 0, 0.55);
+  z-index: 1;
+  position: relative;
+}
+
+.hero-subtitle {
+  margin: 0 0 1rem;
+  font-size: clamp(1rem, 2.5vw, 1.5rem);
+  color: #b8c2cc;
+  z-index: 1;
+  position: relative;
+}
+
+.hero-tag {
+  display: inline-block;
+  margin: 0.25rem 0.35rem;
+  padding: 0.4rem 0.75rem;
+  font-size: clamp(0.9rem, 2vw, 1rem);
+  color: #0b1020;
+  background: linear-gradient(135deg, #61dafb, #61fbb0);
+  border-radius: 999px;
+  box-shadow: 0 8px 18px rgba(97, 218, 251, 0.25);
+  z-index: 1;
+  position: relative;
+}
+
+.hero-tag.accent {
+  background: linear-gradient(135deg, #b461fb, #61dafb);
+  color: white;
+}
+
+@media (max-width: 600px) {
+  .hero {
+    padding: 2rem 1.25rem;
+  }
+}
